@@ -1,0 +1,33 @@
+ body {   
+font-family: Arial, sans-serif;
+max-width: 600px;
+ margin: 50px auto;
+ padding: 10px;
+ }
+h1{
+   padding-left: 30px;
+   font-size: 45px;
+   line-height: 52px;
+   margin-top: 0.5px;
+   color: oran
+       
+}
+ p {
+     margin: 10px 0 0 20px;
+        }
+
+details {
+ background-color:powderblue;
+ margin-bottom: 10px;
+ border-radius: 5px;
+ padding: 10px;
+ box-shadow: 2px 3px grey ;
+}
+
+summary {
+ font-weight: bold;
+ cursor: pointer;
+ outline: none;
+}
+
+
